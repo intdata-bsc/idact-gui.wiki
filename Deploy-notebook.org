@@ -1,4 +1,4 @@
-[[images/deploy_notebook.PNG]]
+[[images/deploy_notebook.png]]
 
 ** Description
 
