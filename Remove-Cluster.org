@@ -1,4 +1,4 @@
-[[images/remove_cluster.PNG]]
+[[images/remove_cluster.png]]
 
 ** Description
 
