@@ -1,2 +1,5 @@
 ** FAQ
 ** Common errors
+** Breaking changes
++ idact-gui v.0.1.0 
+ - idact-gui is not compatibile with .idact.conf file created in idact v.0.7 and earlier. Delete the .idact.conf file or change the "PUBLIC_KEY" entry to "GENERATE_KEY". 
