@@ -1,6 +1,6 @@
 * Welcome to the idact-gui wiki! 
 |[[https://github.com/intdata-bsc/idact-gui/wiki][Home page]]
-|↳ [[https://github.com/intdata-bsc/idact-gui/wiki/Help][Help]]
+|↳ Help
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Deploy-notebook][Deploy notebook]]
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Add-Cluster][Add cluster]]
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Remove-Cluster][Remove cluster]]
