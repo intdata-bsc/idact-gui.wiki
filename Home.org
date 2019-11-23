@@ -8,3 +8,13 @@
  | [[https://github.com/intdata-bsc/idact-gui/wiki/See-running-notebooks][See running notebooks]]
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Show-logs][Show logs]]
 |↳[[https://github.com/intdata-bsc/idact-gui/wiki/FAQ][FAQ]]
+
+* What is idact?
+
+
+
+* idact & idact-gui versions compatibility
+
+| idact  | idact-gui |
+|--------+-----------|
+|    0.8 |     0.1.0 |
