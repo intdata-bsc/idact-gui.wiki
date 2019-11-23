@@ -1,0 +1,10 @@
+[[images/remove_cluster.PNG]]
+
+** Description
+
+
+** Fields purpose
+
+
+** Idact console code
+
