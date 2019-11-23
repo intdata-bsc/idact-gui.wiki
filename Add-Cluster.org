@@ -1,4 +1,4 @@
-[[images/add_cluster.PNG]]
+[[images/add_cluster.png]]
 
 ** Description
 
