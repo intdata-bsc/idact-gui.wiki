@@ -11,7 +11,7 @@ Deploys the notebook on the cluster. Core idact functionality.
 | Nodes | =Allocation parameter= Cluster node count. Jupyter notebook will be deployed on the first node. |
 | Cores per node | =Allocation parameter= CPU core count per node. |
 | Memory per node | =Allocation parameter= |
-| Walltime | =Allocation parameter= Maximum time to allocate the resources for.  |
+| Walltime | =Allocation parameter= Maximum time to allocate the resources for. Expected format: =[days-]hours:minutes:seconds= (for example 00:10:00) or ={days}d {hours}h {minutes}m {seconds}s= - not all necessary and in any order (for example 20m 30s) |
 | Edit native arguments | Shows window in wchich you can edit the native arguments. Currently the only supported names are the ones with =--= before them, therfore they are not required in the name. The value is not validated. |
 
 
