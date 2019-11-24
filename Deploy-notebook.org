@@ -25,7 +25,7 @@ Here is an example idact.notebook command:
 python -m idact.notebook some_cluster_name --nodes 2 --cores 3 --memory-per-node 2GiB --walltime 00:20:00 --native-arg --partition test-partition
 #+END_EXAMPLE 
 Availble arguments table:
-#+STARTUP: align
+
 | Name | Type | Default | Required | Description |
 |------+------+---------+----------+-------------|
 | cluster_name | str |  | + | Name of the cluster on which the notebook would be deployed. | 
