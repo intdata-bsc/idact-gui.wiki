@@ -8,15 +8,20 @@ Adds the cluster to the =.idact.config= file and tries to connect to the superco
 | Name |  Description |
 |------+--------------|
 | Cluster name | Name of the cluster to be added. | 
-| Host |  |
-| User |  |
-| Port |  |
-| Authentication method |   |
-| Password |  |
-| Private key |  |
-| Actions file |  |
-| Use jupyter lab |  |
+| Host | Host name of the supercomputer. |
+| User | Username needed for authentication on the supercomputer. |
+| Port | The ssh port. |
+| Authentication method | =GENERATE_KEY= - the key would be generated in the =~/.ssh= directory and installed on the supercomputer, =PRIVATE_KEY= - authentication would be done using previously generated private key of the user |
+| Password | If the chosen authentication method was =GENERATE_KEY= the password would be required for idact to connct to the supercomputer to add the generated public key to the =authorized_keys= file there |
+| Private key | Path to the previously generated private key of the user. |
+| Actions file | Path to the actions file. In order for idact to find and execute the proper binaries, they must be specified as a list of bash script lines. The file should contain bash commands line after line. |
+| Use jupyter lab | Flag for using the jupyter lab instead of jupyter notebook. |
 
+Exmple actions file:
+#+BEGIN_EXAMPLE
+module load plgrid/tools/python-intel/3.6.2 \\
+echo "test"
+#+END_EXAMPLE
 
 ** Idact console code
 To show help, type:
@@ -40,9 +45,3 @@ Availble arguments table:
 | \-\-install_key| Flag | True | | Flag for letting idact manage the key installation. |
 | \-\-actions-file | str | None | | Path to the actions file. In order for idact to find and execute the proper binaries, they must be specified as a list of bash script lines. The file should contain bash commands line after line. |
 | \-\-use-jupyter-lab| Flag | False | | Flag for using the jupyter lab instead of jupyter notebook. |
-
-Exmple actions file:
-#+BEGIN_EXAMPLE
-module load plgrid/tools/python-intel/3.6.2 \\
-echo "test"
-#+END_EXAMPLE
