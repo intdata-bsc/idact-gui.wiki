@@ -2,7 +2,7 @@
 
 ** Description
 
-Shows the current jobs on the selected cluster.
+Shows the current jobs on the selected cluster. Also allows to cancel it.
 
 ** Fields purpose
 
