@@ -14,12 +14,12 @@ Shows the current jobs on the selected cluster. Also allows to cancel it.
 
 | Column name | Description |
 |-------------+-------------|
-| Job ID | Job ID |
-| End time | Time of the allocation end |
-| Node count | Number of nodes |
-| Node list | List of nodes |
-| Reason | Reason |
-| State | State |
+| Job ID | |
+| End time | |
+| Node count | |
+| Node list | |
+| Reason | |
+| State | |
 
 
 ** Idact console code
@@ -44,7 +44,7 @@ Available arguments table:
 *** idact.scancel
 idact.scancel cancels the slurm job. To show help, type:
 #+BEGIN_EXAMPLE
-python -m idact.scancel--help
+python -m idact.scancel --help
 #+END_EXAMPLE 
 
 Here is an example of idact.scancel command:
