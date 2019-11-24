@@ -2,9 +2,10 @@
 
 ** Description
 
+Allows to edit the clusters configuration of timeouts.
 
 ** Fields purpose
-
-
-** Idact console code
+| Name |  Description |
+|------+--------------|
+| Cluster name | Name of the cluster which timeouts would be edited. It is automatically populated with clusters that are in the =.idact.config= file. | 
 
