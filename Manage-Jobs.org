@@ -49,7 +49,7 @@ python -m idact.scancel --help
 
 Here is an example of idact.scancel command:
 #+BEGIN_EXAMPLE
-python -m idact.scancel cluster_name job _id
+python -m idact.scancel cluster_name job_id
 #+END_EXAMPLE 
 
 Available arguments table:
