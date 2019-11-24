@@ -5,5 +5,8 @@
 
 ** Fields purpose
 
+| Name |  Description |
+|------+--------------|
+| Cluster name | Name of the cluster of witch the jobs would be shown. It is automatically populated with clusters that are in the =.idact.config= file. | 
 
 ** Idact console code
