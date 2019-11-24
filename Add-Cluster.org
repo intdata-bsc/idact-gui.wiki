@@ -2,9 +2,47 @@
 
 ** Description
 
+Adds the cluster to the =.idact.config= file and tries to connect to the supercomputer with given credentials. 
 
 ** Fields purpose
+| Name |  Description |
+|------+--------------|
+| Cluster name | Name of the cluster to be added. | 
+| Host |  |
+| User |  |
+| Port |  |
+| Authentication method |   |
+| Password |  |
+| Private key |  |
+| Actions file |  |
+| Use jupyter lab |  |
 
 
 ** Idact console code
+To show help, type:
+#+BEGIN_EXAMPLE
+python -m idact.add_cluster --help
+#+END_EXAMPLE 
+Here is an example idact.add_cluster command:
+#+BEGIN_EXAMPLE
+python -m idact.add_cluster some_cluster_name username host.pl --auth GENERATE_KEY --actions-file actions.txt --use-jupyter-lab
+#+END_EXAMPLE 
+Availble arguments table:
 
+| Name | Type | Default | Required | Description |
+|------+------+---------+----------+-------------|
+| cluster_name | str |  | + | Name of the cluster to be added. | 
+| user | str | | + | Username needed for authentication on the supercomputer. |
+| host | str | | + | Host name of the supercomputer. |
+| \-\-port, -p | int | 22 | | The ssh port. |
+| \-\-auth | str | =GENERATE_KEY= | | Available values: =GENERATE_KEY= - idact would generate the key in the =~/.ssh= directory and install it on the supercomputer, =PRIVATE_KEY= - authentication would be done using previously generated private key of the user, =ASK_EVERYTIME= - everytime the password is needed idact will ask for it. |
+| \-\-key | str | =~/.ssh= | | Path to the previously generated private key of the user. |
+| \-\-install_key| Flag | True | | Flag for letting idact manage the key installation. |
+| \-\-actions-file | str | None | | Path to the actions file. In order for idact to find and execute the proper binaries, they must be specified as a list of bash script lines. The file should contain bash commands line after line. |
+| \-\-use-jupyter-lab| Flag | False | | Flag for using the jupyter lab instead of jupyter notebook. |
+
+Exmple actions file:
+#+BEGIN_QUOTE
+module load plgrid/tools/python-intel/3.6.2
+echo "test"
+#+END_QUOTE
