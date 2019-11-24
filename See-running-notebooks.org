@@ -9,4 +9,16 @@
 |------+--------------|
 | Cluster name | Name of the cluster of witch the jobs would be shown. It is automatically populated with clusters that are in the =.idact.config= file. | 
 
+*** Jobs table
+
+| Column name | Description |
+|-------------+-------------|
+| Job ID |  |
+| End time |  |
+| Node count |  |
+| Node list |  |
+| Reason |  |
+| State |  |
+
+
 ** Idact console code
