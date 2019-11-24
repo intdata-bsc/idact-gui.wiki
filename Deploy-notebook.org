@@ -1,5 +1,5 @@
 [[images/deploy_notebook.png]]
-
+[[images/edit_native_arguments.png]]
 ** Description
 
 Deploys the notebook on the cluster. Core idact functionality.
@@ -12,6 +12,7 @@ Deploys the notebook on the cluster. Core idact functionality.
 | Cores per node | =Allocation parameter= CPU core count per node. |
 | Memory per node | =Allocation parameter= |
 | Walltime | =Allocation parameter= Maximum time to allocate the resources for.  |
+| Edit native arguments | Shows window in wchich you can edit the native arguments. Currently the only supported names are the ones with =--= before them, therfore they are not required in the name. The value is not validated. |
 
 
 ** Idact console code
