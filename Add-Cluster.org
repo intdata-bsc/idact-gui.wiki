@@ -43,6 +43,6 @@ Availble arguments table:
 
 Exmple actions file:
 #+BEGIN_QUOTE
-module load plgrid/tools/python-intel/3.6.2
+module load plgrid/tools/python-intel/3.6.2 \\
 echo "test"
 #+END_QUOTE
