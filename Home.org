@@ -9,9 +9,7 @@
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Show-logs][Show logs]]
 |↳[[https://github.com/intdata-bsc/idact-gui/wiki/FAQ][FAQ]]
 
-* What is idact?
-
-
+Idact-gui is a graphical interface for the idact library.
 
 * idact & idact-gui versions compatibility
 
