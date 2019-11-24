@@ -2,6 +2,7 @@
 
 ** Description
 
+Deploys the notebook on the cluster. Core idact functionality.
 
 ** Fields purpose
 | Name |  Description |
