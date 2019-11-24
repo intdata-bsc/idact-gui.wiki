@@ -5,7 +5,7 @@
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Add-Cluster][Add cluster]]
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Remove-Cluster][Remove cluster]]
  | [[https://github.com/intdata-bsc/idact-gui/wiki/Edit-clusters-configuration][Edit clusters configuration]]
- | [[https://github.com/intdata-bsc/idact-gui/wiki/See-running-notebooks][See running notebooks]]
+ | [[https://github.com/intdata-bsc/idact-gui/wiki/See-running-notebooks][Manage Jobs]]
 |↳[[https://github.com/intdata-bsc/idact-gui/wiki/FAQ][FAQ]]
 
 * idact & idact-gui versions compatibility
