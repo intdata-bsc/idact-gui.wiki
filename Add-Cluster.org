@@ -42,7 +42,7 @@ Availble arguments table:
 | \-\-use-jupyter-lab| Flag | False | | Flag for using the jupyter lab instead of jupyter notebook. |
 
 Exmple actions file:
-#+BEGIN_QUOTE
+#+BEGIN_EXAMPLE
 module load plgrid/tools/python-intel/3.6.2 \\
 echo "test"
-#+END_QUOTE
+#+END_EXAMPLE
