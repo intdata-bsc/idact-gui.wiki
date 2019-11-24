@@ -2,6 +2,7 @@
 
 ** Description
 
+Shows the current jobs on the selected cluster.
 
 ** Fields purpose
 
