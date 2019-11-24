@@ -14,12 +14,48 @@ Shows the current jobs on the selected cluster. Also allows to cancel it.
 
 | Column name | Description |
 |-------------+-------------|
-| Job ID |  |
-| End time |  |
-| Node count |  |
-| Node list |  |
-| Reason |  |
-| State |  |
+| Job ID | Job ID |
+| End time | Time of the allocation end |
+| Node count | Number of nodes |
+| Node list | List of nodes |
+| Reason | Reason |
+| State | State |
 
 
 ** Idact console code
+
+*** idact.squeue 
+idact.squeue shows information about jobs located in the Slurm scheduling queue. To show help, type:
+#+BEGIN_EXAMPLE
+python -m idact.squeue --help
+#+END_EXAMPLE 
+
+Here is an example of idact.squeue command:
+#+BEGIN_EXAMPLE
+python -m idact.squeue cluster_name
+#+END_EXAMPLE 
+
+Available arguments table:
+
+| Name | Type | Default | Required | Description |
+|------+------+---------+----------+-------------|
+| cluster_name | str |  | + | Name of the cluster on which the squeue command would be executed | 
+
+*** idact.scancel
+idact.scancel cancels the slurm job. To show help, type:
+#+BEGIN_EXAMPLE
+python -m idact.scancel--help
+#+END_EXAMPLE 
+
+Here is an example of idact.scancel command:
+#+BEGIN_EXAMPLE
+python -m idact.scancel cluster_name job _id
+#+END_EXAMPLE 
+
+Available arguments table:
+
+| Name | Type | Default | Required | Description |
+|------+------+---------+----------+-------------|
+| cluster_name | str |  | + | Name of the cluster on which the squeue command would be executed | 
+| job_id | str |  | + | id of the job to be cancelled | 
+
