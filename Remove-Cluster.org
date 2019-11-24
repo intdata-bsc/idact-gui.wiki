@@ -12,7 +12,7 @@ Rmoves the cluster form the =.idact.conf= file.
 ** Idact console code
 To show help, type:
 #+BEGIN_EXAMPLE
-python -m idact.remove_cluster--help
+python -m idact.remove_cluster --help
 #+END_EXAMPLE 
 Here is an example idact.remove_cluster command:
 #+BEGIN_EXAMPLE
