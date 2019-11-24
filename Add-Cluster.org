@@ -19,7 +19,7 @@ Adds the cluster to the =.idact.config= file and tries to connect to the superco
 
 Exmple actions file:
 #+BEGIN_EXAMPLE
-module load plgrid/tools/python-intel/3.6.2 \\
+module load plgrid/tools/python-intel/3.6.2
 echo "test"
 #+END_EXAMPLE
 
