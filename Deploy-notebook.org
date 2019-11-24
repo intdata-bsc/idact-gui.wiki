@@ -4,6 +4,13 @@
 
 
 ** Fields purpose
+| Name |  Description |
+|------+--------------|
+| Cluster name | Name of the cluster on which the notebook would be deployed. It is automatically populated with clusters that are in the =.idact.config= file | 
+| Nodes | [Allocation parameter] Cluster node count. Jupyter notebook will be deployed on the first node |
+| Cores per node | [Allocation parameter] CPU core count per node. |
+| Memory per node | [Allocation parameter] |
+| Walltime | [Allocation parameter] Maximum time to allocate the resources for.  |
 
 
 ** Idact console code
