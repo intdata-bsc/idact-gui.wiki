@@ -17,7 +17,7 @@ Adds the cluster to the =.idact.config= file and tries to connect to the superco
 | Actions file | Path to the actions file. In order for idact to find and execute the proper binaries, they must be specified as a list of bash script lines. The file should contain bash commands line after line. |
 | Use jupyter lab | Flag for using the jupyter lab instead of jupyter notebook. |
 
-Exmple actions file:
+*** Exmple actions file:
 #+BEGIN_EXAMPLE
 module load plgrid/tools/python-intel/3.6.2
 echo "test"
