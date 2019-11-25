@@ -17,7 +17,7 @@ Shows the current jobs on the selected cluster. Also allows to cancel it.
 | Job ID | ID of a SLURM job on the supecomputer. |
 | End time | Time when the job ends (end time of nodes allocation). |
 | Node count | Number of nodes allocated to the job or the minimum number of nodes required by a pending job. |
-| Node list | List of nodes names. |
+| Node list | List of node names. |
 | Reason | The reason a job is in its current state. It identifies the reason why a job is waiting for execution. |
 | State | Current state of a job. The typical states are PENDING, RUNNING, SUSPENDED, COMPLETING, and COMPLETED. |
 
