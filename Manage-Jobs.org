@@ -14,12 +14,12 @@ Shows the current jobs on the selected cluster. Also allows to cancel it.
 
 | Column name | Description |
 |-------------+-------------|
-| Job ID | |
-| End time | |
-| Node count | |
-| Node list | |
-| Reason | |
-| State | |
+| Job ID | ID of a SLURM job on the supecomputer. |
+| End time | Time when the job ends (end time of nodes allocation). |
+| Node count | Count of nodes a job has deployed. |
+| Node list | List of nodes names. |
+| Reason | The reason a job is in its current state. It identifies the reason why a job is waiting for execution. |
+| State | Current state of a job. The typical states are PENDING, RUNNING, SUSPENDED, COMPLETING, and COMPLETED. |
 
 
 ** Idact console code
