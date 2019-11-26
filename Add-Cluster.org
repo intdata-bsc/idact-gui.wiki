@@ -41,7 +41,7 @@ Availble arguments table:
 | host | str | | + | Host name of the supercomputer. |
 | \-\-port, -p | int | 22 | | The ssh port. |
 | \-\-auth | str | =GENERATE_KEY= | | Available values: =GENERATE_KEY= - idact would generate the key in the =~/.ssh= directory and install it on the supercomputer, =PRIVATE_KEY= - authentication would be done using previously generated private key of the user, =ASK_EVERYTIME= - everytime the password is needed idact will ask for it. |
-| \-\-key | str | =~/.ssh= | | Path to the previously generated private key of the user. |
+| \-\-key | str | =~/.ssh= | | Path to the previously generated private key of the user (f.eg. from ssh-keygen command). |
 | \-\-install_key| Flag | True | | Flag for letting idact manage the key installation. |
 | \-\-actions-file | str | None | | Path to the actions file. In order for idact to find and execute the proper binaries, they must be specified as a list of bash script lines. The file should contain bash commands line after line. |
 | \-\-use-jupyter-lab| Flag | False | | Flag for using the jupyter lab instead of jupyter notebook. |
