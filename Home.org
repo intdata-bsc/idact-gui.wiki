@@ -10,6 +10,7 @@
 
 * idact & idact-gui versions compatibility
 
-| [[https://github.com/intdata-bsc/idact][idact]]  | [[https://github.com/intdata-bsc/idact-gui][idact-gui]] |
+| [[https://github.com/intdata-bsc/idact][idact]]  | [[https://github.com/intdata-bsc/idact-gui][idact-gui]] | 
 |--------+-----------|
 |    0.8 |     0.1.0 |
+|    0.9 |     0.2.0 |
