@@ -12,12 +12,12 @@ Adds the cluster to the =.idact.config= file and tries to connect to the superco
 | User | Username needed for authentication on the supercomputer. |
 | Port | The ssh port. |
 | Authentication method | =GENERATE_KEY= - the key would be generated in the =~/.ssh= directory and installed on the supercomputer, =PRIVATE_KEY= - authentication would be done using previously generated private key of the user |
-| Password | If the chosen authentication method was =GENERATE_KEY= the password would be required for idact to connct to the supercomputer to add the generated public key to the =authorized_keys= file there |
+| Password | If the chosen authentication method was =GENERATE_KEY= the password would be required for idact to connect to the supercomputer to add the generated public key to the =authorized_keys= file there |
 | Private key | Path to the previously generated private key of the user. |
 | Actions file | Path to the actions file. In order for idact to find and execute the proper binaries, they must be specified as a list of bash script lines. The file should contain bash commands line after line. |
 | Use jupyter lab | Flag for using the jupyter lab instead of jupyter notebook. |
 
-*** Exmple actions file:
+*** Example actions file:
 #+BEGIN_EXAMPLE
 module load plgrid/tools/python-intel/3.6.2
 echo "test"
@@ -32,7 +32,7 @@ Here is an example idact.add_cluster command:
 #+BEGIN_EXAMPLE
 python -m idact.add_cluster some_cluster_name username host.pl --auth GENERATE_KEY --actions-file actions.txt --use-jupyter-lab
 #+END_EXAMPLE 
-Availble arguments table:
+Available arguments table:
 
 | Name | Type | Default | Required | Description |
 |------+------+---------+----------+-------------|
