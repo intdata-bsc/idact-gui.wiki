@@ -2,9 +2,24 @@
 
 ** Description
 
+Rmoves the cluster form the =.idact.conf= file.
 
 ** Fields purpose
-
+| Name |  Description |
+|------+--------------|
+| Cluster name | Name of the cluster which would be removed. It is automatically populated with clusters that are in the =.idact.config= file. | 
 
 ** Idact console code
+To show help, type:
+#+BEGIN_EXAMPLE
+python -m idact.remove_cluster --help
+#+END_EXAMPLE 
+Here is an example idact.remove_cluster command:
+#+BEGIN_EXAMPLE
+python -m idact.remove_cluster some_cluster_name 
+#+END_EXAMPLE 
+Availble arguments table:
 
+| Name | Type | Default | Required | Description |
+|------+------+---------+----------+-------------|
+| cluster_name | str |  | + | Name of the cluster which would be removed. It must already be present in the config file. | 

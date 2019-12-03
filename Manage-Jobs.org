@@ -1,0 +1,61 @@
+[[images/show_jobs_in_the_queue.png]]
+
+** Description
+
+Shows the current jobs on the selected cluster. Also allows to cancel it.
+
+** Fields purpose
+
+| Name |  Description |
+|------+--------------|
+| Cluster name | Name of the cluster of witch the jobs would be shown. It is automatically populated with clusters that are in the =.idact.config= file. | 
+
+*** Jobs table
+
+| Column name | Description |
+|-------------+-------------|
+| Job ID | ID of a SLURM job on the supecomputer. |
+| End time | Time when the job ends (end time of nodes allocation). |
+| Node count | Number of nodes allocated to the job or the minimum number of nodes required by a pending job. |
+| Node list | List of node names. |
+| Reason | The reason a job is in its current state. It identifies the reason why a job is waiting for execution. |
+| State | Current state of a job. The typical states are PENDING, RUNNING, SUSPENDED, COMPLETING, and COMPLETED. |
+
+
+** Idact console code
+
+*** idact.squeue 
+idact.squeue shows information about jobs located in the Slurm scheduling queue. To show help, type:
+#+BEGIN_EXAMPLE
+python -m idact.squeue --help
+#+END_EXAMPLE 
+
+Here is an example of idact.squeue command:
+#+BEGIN_EXAMPLE
+python -m idact.squeue cluster_name
+#+END_EXAMPLE 
+
+Available arguments table:
+
+| Name | Type | Default | Required | Description |
+|------+------+---------+----------+-------------|
+| cluster_name | str |  | + | Name of the cluster on which the squeue command would be executed | 
+
+*** idact.scancel
+idact.scancel cancels the slurm job. To show help, type:
+#+BEGIN_EXAMPLE
+python -m idact.scancel --help
+#+END_EXAMPLE 
+
+Here is an example of idact.scancel command:
+#+BEGIN_EXAMPLE
+python -m idact.scancel cluster_name job_id
+#+END_EXAMPLE 
+
+Available arguments table:
+
+| Name | Type | Default | Required | Description |
+|------+------+---------+----------+-------------|
+| cluster_name | str |  | + | Name of the cluster on which the squeue command would be executed | 
+| job_id | str |  | + | id of the job to be cancelled | 
+
