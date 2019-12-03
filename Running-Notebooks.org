@@ -1,4 +1,4 @@
-[[images/running_notebooks.png.png]]
+[[images/running_notebooks.png]]
 
 ** Description
 
