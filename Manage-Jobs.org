@@ -1,4 +1,4 @@
-[[images/show_jobs_in_the_queue.png]]
+[[images/manage_jobs.png]]
 
 ** Description
 
