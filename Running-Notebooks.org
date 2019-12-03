@@ -2,13 +2,13 @@
 
 ** Description
 
-Shows allocated nodes and local ports for Jupyter Notebooks (if were deployed) on the selected cluster. Also allows to cancel jobs, open deployed notebook in the browser and deploy a notebook on the allocated node
+Shows allocated nodes and local ports for Jupyter Notebooks (if were deployed) on the selected cluster. Also allows to cancel jobs, open deployed notebook in the browser and deploy a notebook on the allocated node.
 
 ** Fields purpose
 
 | Name |  Description |
 |------+--------------|
-| Cluster name | Name of the cluster of witch nodes and Jupyter Notebooks should be shown. It is automatically populated with clusters that are in the =.idact.config= file. | 
+| Cluster name | Name of the cluster of which nodes and Jupyter Notebooks should be shown. It is automatically populated with clusters that are in the =.idact.config= file. | 
 
 *** Nodes tree
 
